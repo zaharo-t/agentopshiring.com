@@ -1,0 +1,55 @@
+---
+const links = [
+  { label: 'The Role', href: '/the-role' },
+  { label: 'Hiring Guide', href: '/hiring-guide' },
+  { label: 'Interview Process', href: '/interview-process' },
+  { label: 'First 90 Days', href: '/first-90-days' },
+  { label: 'About', href: '/about' },
+];
+---
+
+<footer class="bg-slate text-white py-16 mt-24 relative overflow-hidden">
+  <div class="blob blob-teal w-64 h-64 -top-32 -right-16 opacity-20 blob-animate"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid md:grid-cols-3 gap-12">
+      <div>
+        <h3 class="font-heading text-xl font-bold mb-4 text-lime">AgentOps Hiring</h3>
+        <p class="text-slate-muted text-sm leading-relaxed">
+          Your friendly guide to hiring Agent Ops talent. Because AI agents are only as good as the humans who run them.
+        </p>
+      </div>
+      <div>
+        <h4 class="font-mono text-xs uppercase tracking-wider text-slate-muted mb-4">Guides</h4>
+        <ul class="space-y-2">
+          {links.map((link) => (
+            <li>
+              <a href={link.href} class="text-sm text-white/70 hover:text-lime transition-colors">
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-mono text-xs uppercase tracking-wider text-slate-muted mb-4">Get Started</h4>
+        <p class="text-sm text-white/70 mb-4">Ready to hire your first Agent Ops person?</p>
+        <a
+          href="https://resonancesearch.com/apply"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex px-5 py-2.5 rounded-full bg-lime text-slate font-semibold text-sm hover:bg-lime-light"
+        >
+          Let's Talk
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-white/50">
+        <a href="https://resonancesearch.com" target="_blank" rel="noopener noreferrer" class="text-lime hover:underline">resonancesearch.com</a>
+      </p>
+      <p class="text-sm text-white/30">&copy; {new Date().getFullYear()} AgentOps Hiring. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

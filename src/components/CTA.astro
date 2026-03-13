@@ -1,0 +1,57 @@
+---
+interface Props {
+  text?: string;
+  variant?: 'primary' | 'secondary' | 'lime';
+  size?: 'sm' | 'md' | 'lg';
+  class?: string;
+}
+
+const {
+  text = 'Get Started',
+  variant = 'primary',
+  size = 'md',
+  class: className = '',
+} = Astro.props;
+
+const baseClasses = 'inline-flex items-center justify-center font-semibold rounded-full transition-all relative overflow-hidden';
+
+const variants = {
+  primary: 'bg-teal text-white hover:bg-teal-dark',
+  secondary: 'bg-slate text-white hover:bg-slate-light',
+  lime: 'bg-lime text-slate hover:bg-lime-light',
+};
+
+const sizes = {
+  sm: 'px-5 py-2 text-sm',
+  md: 'px-7 py-3 text-base',
+  lg: 'px-9 py-4 text-lg',
+};
+---
+
+<a
+  href="https://resonancesearch.com/apply"
+  target="_blank"
+  rel="noopener noreferrer"
+  class:list={[baseClasses, variants[variant], sizes[size], 'cta-btn', className]}
+>
+  {text}
+</a>
+
+<script>
+  document.querySelectorAll('.cta-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      const rect = (e.currentTarget as HTMLElement).getBoundingClientRect();
+      const colors = ['#A3E635', '#FB7185', '#FCD34D', '#0D9488', '#38bdf8'];
+      for (let i = 0; i < 12; i++) {
+        const piece = document.createElement('div');
+        piece.className = 'confetti-piece';
+        piece.style.left = rect.left + rect.width / 2 + (Math.random() - 0.5) * 80 + 'px';
+        piece.style.top = rect.top + 'px';
+        piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.transform = `rotate(${Math.random() * 360}deg)`;
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 900);
+      }
+    });
+  });
+</script>

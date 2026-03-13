@@ -1,0 +1,327 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CTA from '../components/CTA.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+---
+
+<BaseLayout
+  title="Hiring Guide — AgentOps Hiring"
+  description="Step-by-step guide to hiring Agent Ops talent. From job description to offer letter. Comp ranges, sourcing, and practical tips for founders."
+>
+  <!-- Progress bar -->
+  <div id="progress" class="progress-bar" style="width: 0%"></div>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden py-20 sm:py-28">
+    <div class="blob blob-lime blob-animate w-[450px] h-[450px] -top-40 -left-40 opacity-20"></div>
+    <div class="blob blob-coral blob-animate w-[250px] h-[250px] top-40 right-[5%] opacity-15" style="animation-delay: -3s;"></div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center">
+        <span class="label text-lime-light mb-4 block a-up" style="color: #65a30d;">Guide 2 of 4</span>
+        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-slate leading-tight mb-6 a-up d1">
+          The step-by-step <span class="text-teal">hiring guide</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-light a-up d2 max-w-2xl mx-auto">
+          From "I think I need an Agent Ops person" to "Welcome to the team!" — here's every step, in order.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 1 -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="step-number bg-teal text-white">1</div>
+            <span class="label text-teal">Step One</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate mb-6">
+            Define what you actually need
+          </h2>
+          <p class="text-lg text-slate-light mb-6">
+            Before writing a job description, answer these questions:
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-lime/40 flex items-center justify-center flex-shrink-0 text-sm mt-0.5">✓</span>
+              <span class="text-slate-light">What manual workflows are eating your team's time? (Enrichment, outbound, reporting, research?)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-lime/40 flex items-center justify-center flex-shrink-0 text-sm mt-0.5">✓</span>
+              <span class="text-slate-light">Do you need someone to build workflows, maintain them, or both?</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-lime/40 flex items-center justify-center flex-shrink-0 text-sm mt-0.5">✓</span>
+              <span class="text-slate-light">Are you using any AI tools already (Clay, n8n, Zapier)? Or starting from scratch?</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-lime/40 flex items-center justify-center flex-shrink-0 text-sm mt-0.5">✓</span>
+              <span class="text-slate-light">Who will this person report to? (CEO, COO, Head of Growth?)</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <div class="card p-8">
+            <h3 class="font-heading text-lg font-bold mb-4 text-teal">Pro Tip</h3>
+            <p class="text-slate-light">
+              Don't try to hire a unicorn. At early stage, you need someone with strong operations instincts and AI tooling experience — a BizOps or RevOps person who has been automating workflows with Clay and n8n. At scale, you'll want specialists and eventually a team lead.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 2 -->
+  <section class="py-16 bg-bg relative overflow-hidden">
+    <div class="blob blob-yellow blob-animate w-[300px] h-[300px] -bottom-20 -left-20 opacity-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="order-2 lg:order-1 reveal">
+          <div class="card p-8 bg-white">
+            <h3 class="font-heading text-lg font-bold mb-4">Sample Job Title Options</h3>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3 p-3 rounded-xl bg-bg">
+                <span class="text-lg">⭐</span>
+                <span class="font-semibold text-slate">Agent Ops (IC)</span>
+              </div>
+              <div class="flex items-center gap-3 p-3 rounded-xl bg-bg">
+                <span class="text-lg">⭐</span>
+                <span class="font-semibold text-slate">Agent Ops Lead</span>
+              </div>
+              <div class="flex items-center gap-3 p-3 rounded-xl bg-bg">
+                <span class="text-lg">🤷</span>
+                <span class="text-slate-light">Head of Agent Ops (for senior hires)</span>
+              </div>
+              <div class="flex items-center gap-3 p-3 rounded-xl bg-bg">
+                <span class="text-lg">🤷</span>
+                <span class="text-slate-light">AI Automation Lead</span>
+              </div>
+              <div class="flex items-center gap-3 p-3 rounded-xl bg-bg border border-coral/30">
+                <span class="text-lg">❌</span>
+                <span class="text-slate-muted">"AI Engineer" — wrong talent pool entirely</span>
+              </div>
+              <div class="flex items-center gap-3 p-3 rounded-xl bg-bg border border-coral/30">
+                <span class="text-lg">❌</span>
+                <span class="text-slate-muted">"Prompt Engineer" — too narrow, and it's commoditizing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2 reveal">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="step-number bg-coral text-white">2</div>
+            <span class="label text-coral">Step Two</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate mb-6">
+            Write a job description that attracts the right people
+          </h2>
+          <p class="text-lg text-slate-light mb-6">
+            The biggest mistake? Making it sound like you want an AI engineer. Agent Ops is an operations role — your JD should reflect that. Focus on workflows to own, tools to use, and business outcomes to deliver.
+          </p>
+          <p class="text-lg text-slate-light">
+            Focus on outcomes ("automate our prospect enrichment pipeline") over credentials ("CS degree required"). The best Agent Ops people come from BizOps, RevOps, and Chief of Staff backgrounds.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 3 -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="step-number bg-lime text-slate">3</div>
+            <span class="label" style="color: #65a30d;">Step Three</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate mb-6">
+            Source from the right places
+          </h2>
+          <p class="text-lg text-slate-light mb-6">
+            You won't find "Agent Ops" on most people's LinkedIn headline (yet). They're currently working as RevOps leads, BizOps managers, and Chiefs of Staff. Here's where to look:
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="text-xl">🔍</span>
+              <div>
+                <p class="font-semibold text-slate">RevOps &amp; BizOps communities</p>
+                <p class="text-sm text-slate-muted">Where operations practitioners share automation workflows and tips</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-xl">🐦</span>
+              <div>
+                <p class="font-semibold text-slate">AI automation Twitter/X &amp; LinkedIn</p>
+                <p class="text-sm text-slate-muted">Look for people sharing Clay workflows, n8n builds, and Make automations</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-xl">🏗️</span>
+              <div>
+                <p class="font-semibold text-slate">Startup ops teams at AI-native companies</p>
+                <p class="text-sm text-slate-muted">People already doing this work under different titles</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-xl">🤝</span>
+              <div>
+                <p class="font-semibold text-slate">Specialized Agent Ops recruiters</p>
+                <p class="text-sm text-slate-muted">Like Resonance Search — we know where these people are</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <div class="card p-8 bg-cream border-yellow/30">
+            <h3 class="font-heading text-lg font-bold mb-4">Common Sourcing Mistake</h3>
+            <p class="text-slate-light mb-4">
+              Don't source from engineering talent pools. The best Agent Ops hires come from:
+            </p>
+            <ul class="space-y-2 text-slate-light">
+              <li>• RevOps leads who automated their enrichment workflows</li>
+              <li>• Chiefs of Staff who built agentic processes for their CEO</li>
+              <li>• BizOps managers at startups who became the AI automation person</li>
+              <li>• Growth ops people who replaced manual sequences with Clay + n8n</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 4 -->
+  <section class="py-16 bg-bg relative overflow-hidden">
+    <div class="blob blob-teal blob-animate w-[300px] h-[300px] -top-20 -right-20 opacity-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="order-2 lg:order-1 reveal">
+          <div class="card p-8 bg-white">
+            <h3 class="font-heading text-lg font-bold mb-4">Compensation Ranges (2026)</h3>
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-bg">
+                <div class="flex justify-between items-center mb-1">
+                  <span class="font-semibold text-slate">Agent Ops (IC)</span>
+                  <span class="font-mono text-sm text-teal">$130k-$170k</span>
+                </div>
+                <p class="text-sm text-slate-muted">1-3 years AI tooling experience, ops background</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-bg">
+                <div class="flex justify-between items-center mb-1">
+                  <span class="font-semibold text-slate">Senior Agent Ops</span>
+                  <span class="font-mono text-sm text-teal">$160k-$210k</span>
+                </div>
+                <p class="text-sm text-slate-muted">2-4 years AI tooling, production workflow track record</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-bg">
+                <div class="flex justify-between items-center mb-1">
+                  <span class="font-semibold text-slate">Head of Agent Ops</span>
+                  <span class="font-mono text-sm text-coral">$200k+</span>
+                </div>
+                <p class="text-sm text-slate-muted">Strategic leader, builds and manages the function</p>
+              </div>
+            </div>
+            <p class="text-xs text-slate-muted mt-4">* Operational ranges, not engineering ranges. Equity varies by stage.</p>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2 reveal">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="step-number bg-yellow text-slate">4</div>
+            <span class="label text-yellow" style="color: #ca8a04;">Step Four</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate mb-6">
+            Set the right compensation
+          </h2>
+          <p class="text-lg text-slate-light mb-6">
+            Agent Ops comp reflects operational roles with an AI tooling premium — not engineering market rates. The biggest comp drivers: production track record (workflows that actually ran), tooling depth (Clay + n8n expertise), and operations background.
+          </p>
+          <p class="text-lg text-slate-light">
+            Be transparent about comp from the start. Good Agent Ops candidates have options — they can stay in RevOps leadership or make the jump. Make the offer compelling.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 5 -->
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center reveal">
+        <div class="flex items-center gap-4 justify-center mb-6">
+          <div class="step-number bg-teal text-white">5</div>
+          <span class="label text-teal">Step Five</span>
+        </div>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate mb-6">
+          Close the deal
+        </h2>
+        <p class="text-lg text-slate-light mb-8 max-w-2xl mx-auto">
+          When you've found your person, move fast. The best Agent Ops candidates are already doing valuable work in their current roles. Here's what seals the deal:
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-6 mt-8">
+        <div class="card p-6 text-center reveal">
+          <div class="w-14 h-14 rounded-2xl bg-lime/30 flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl">🎯</span>
+          </div>
+          <h3 class="font-heading font-bold mb-2">Clear Scope</h3>
+          <p class="text-sm text-slate-light">Show them the workflows to automate and the business impact they'll own.</p>
+        </div>
+        <div class="card p-6 text-center reveal">
+          <div class="w-14 h-14 rounded-2xl bg-coral/20 flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl">🧑‍💻</span>
+          </div>
+          <h3 class="font-heading font-bold mb-2">Autonomy</h3>
+          <p class="text-sm text-slate-light">These folks thrive with ownership. Let them pick the tools and design the workflows.</p>
+        </div>
+        <div class="card p-6 text-center reveal">
+          <div class="w-14 h-14 rounded-2xl bg-yellow/30 flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl">📈</span>
+          </div>
+          <h3 class="font-heading font-bold mb-2">Growth Path</h3>
+          <p class="text-sm text-slate-light">IC → Senior → Head of Agent Ops. Show them this is a career, not a gig.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 relative overflow-hidden">
+    <div class="blob blob-coral blob-animate w-[400px] h-[400px] -bottom-40 -left-40 opacity-20"></div>
+
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal">
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate mb-4">
+        Need help with the hiring process?
+      </h2>
+      <p class="text-lg text-slate-light mb-8">
+        We've placed dozens of Agent Ops hires. Let us help you find yours.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <CTA text="Get Help Hiring" variant="primary" size="lg" />
+        <a href="/interview-process" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-white text-slate font-semibold text-lg border border-border hover:border-teal hover:text-teal">
+          Next: Interview Process →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('progress');
+      if (!bar) return;
+      const winHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrolled = (window.scrollY / winHeight) * 100;
+      bar.style.width = scrolled + '%';
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,308 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CTA from '../components/CTA.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+---
+
+<BaseLayout
+  title="Interview Process — AgentOps Hiring"
+  description="How to interview Agent Ops candidates. What to test for, sample workflow exercises, and red flags. Evaluate operations talent for agentic workflows."
+>
+  <!-- Progress bar -->
+  <div id="progress" class="progress-bar" style="width: 0%"></div>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden py-20 sm:py-28">
+    <div class="blob blob-teal blob-animate w-[400px] h-[400px] -top-40 -right-40 opacity-20"></div>
+    <div class="blob blob-yellow blob-animate w-[300px] h-[300px] bottom-0 -left-20 opacity-15" style="animation-delay: -4s;"></div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center">
+        <span class="label text-teal mb-4 block a-up">Guide 3 of 4</span>
+        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-slate leading-tight mb-6 a-up d1">
+          How to interview <span class="text-teal">Agent Ops</span> candidates
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-light a-up d2 max-w-2xl mx-auto">
+          Forget coding tests. Agent Ops interviews need an operations-focused playbook. Here's ours.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Overview -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading
+        label="The process"
+        title="Our Recommended Interview Flow"
+        subtitle="Four stages, designed to assess the unique skills Agent Ops requires."
+      />
+
+      <div class="grid md:grid-cols-4 gap-6 mt-12">
+        <div class="text-center reveal">
+          <div class="step-number bg-lime text-slate mx-auto mb-4">1</div>
+          <h3 class="font-heading font-bold mb-2">Intro Call</h3>
+          <p class="text-sm text-slate-muted">30 min screen</p>
+          <div class="mt-3 h-1 bg-lime rounded-full"></div>
+        </div>
+        <div class="text-center reveal">
+          <div class="step-number bg-coral text-white mx-auto mb-4">2</div>
+          <h3 class="font-heading font-bold mb-2">Ops Deep Dive</h3>
+          <p class="text-sm text-slate-muted">60 min conversation</p>
+          <div class="mt-3 h-1 bg-coral rounded-full"></div>
+        </div>
+        <div class="text-center reveal">
+          <div class="step-number bg-teal text-white mx-auto mb-4">3</div>
+          <h3 class="font-heading font-bold mb-2">Workflow Exercise</h3>
+          <p class="text-sm text-slate-muted">45 min practical</p>
+          <div class="mt-3 h-1 bg-teal rounded-full"></div>
+        </div>
+        <div class="text-center reveal">
+          <div class="step-number bg-yellow text-slate mx-auto mb-4">4</div>
+          <h3 class="font-heading font-bold mb-2">Culture &amp; Values</h3>
+          <p class="text-sm text-slate-muted">30 min team fit</p>
+          <div class="mt-3 h-1 bg-yellow rounded-full"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 1 -->
+  <section class="py-16 bg-bg relative overflow-hidden">
+    <div class="blob blob-lime blob-animate w-[300px] h-[300px] -top-20 -left-20 opacity-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-start">
+        <div class="reveal">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="step-number bg-lime text-slate">1</div>
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate">Intro Call (30 min)</h2>
+          </div>
+          <p class="text-lg text-slate-light mb-6">
+            This is a vibe check and alignment screen. You're looking for operations mindset, automation experience, and genuine enthusiasm for building workflows that replace manual work.
+          </p>
+          <h3 class="font-heading text-lg font-bold mb-4">Questions to Ask:</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <span class="text-teal mt-1">→</span>
+              <span class="text-slate-light">"Tell me about an agentic workflow you've built. What did it automate, and what happened when things broke?"</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-teal mt-1">→</span>
+              <span class="text-slate-light">"What tools do you use most? Walk me through a recent Clay or n8n build."</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-teal mt-1">→</span>
+              <span class="text-slate-light">"How do you decide which manual workflows are worth automating?"</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <div class="card p-8 bg-white">
+            <h3 class="font-heading text-lg font-bold mb-4 text-lime" style="color: #65a30d;">Green Flags</h3>
+            <ul class="space-y-2 text-slate-light mb-6">
+              <li>• Talks about workflows in terms of business outcomes, not just tools</li>
+              <li>• Has built automations that real teams actually depended on</li>
+              <li>• Curious about your specific GTM motion and manual workflows</li>
+              <li>• Mentions iteration and maintenance — not just building</li>
+            </ul>
+
+            <h3 class="font-heading text-lg font-bold mb-4 text-coral">Red Flags</h3>
+            <ul class="space-y-2 text-slate-light">
+              <li>• Only talks about AI in abstract terms — no production examples</li>
+              <li>• Focuses on engineering/coding — "I'd build a Python script for that"</li>
+              <li>• Built demos but nothing that ran in production for a real team</li>
+              <li>• Doesn't think about quality, edge cases, or what breaks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 2 -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-start">
+        <div class="order-2 lg:order-1 reveal">
+          <div class="card p-8">
+            <h3 class="font-heading text-lg font-bold mb-4">Sample Ops Deep Dive Topics</h3>
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-bg">
+                <p class="font-semibold text-slate mb-1">Workflow architecture</p>
+                <p class="text-sm text-slate-muted">How would you design an enrichment pipeline that takes a list of companies and outputs qualified prospects with verified contacts?</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-bg">
+                <p class="font-semibold text-slate mb-1">Tool selection decisions</p>
+                <p class="text-sm text-slate-muted">When would you use Clay vs. n8n vs. Make for a given workflow? What drives the choice?</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-bg">
+                <p class="font-semibold text-slate mb-1">Failure &amp; iteration</p>
+                <p class="text-sm text-slate-muted">Your outbound workflow's reply rate drops 40%. Walk me through how you diagnose and fix it.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-bg">
+                <p class="font-semibold text-slate mb-1">Prioritization</p>
+                <p class="text-sm text-slate-muted">You join a company with 15 manual workflows. How do you decide which to automate first?</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2 reveal">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="step-number bg-coral text-white">2</div>
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate">Ops Deep Dive (60 min)</h2>
+          </div>
+          <p class="text-lg text-slate-light mb-6">
+            This is where you dig into their operational thinking. Present real scenarios from your company and see how they approach the problem.
+          </p>
+          <p class="text-lg text-slate-light mb-6">
+            You're testing for operations instincts — do they think about reliability, edge cases, business impact? Not whether they can write code.
+          </p>
+          <div class="bg-cream p-6 rounded-2xl border border-yellow/30">
+            <p class="font-semibold text-slate mb-2">Format tip</p>
+            <p class="text-slate-light text-sm">Make it collaborative. You want to see how they'd work with your team, translate business needs into workflows, and handle ambiguity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 3 -->
+  <section class="py-16 bg-bg relative overflow-hidden">
+    <div class="blob blob-coral blob-animate w-[300px] h-[300px] -bottom-20 -right-20 opacity-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-start">
+        <div class="reveal">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="step-number bg-teal text-white">3</div>
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate">Workflow Exercise (45 min)</h2>
+          </div>
+          <p class="text-lg text-slate-light mb-6">
+            The most revealing part of the process. Give them a real (simplified) business problem and watch them design a workflow.
+          </p>
+
+          <h3 class="font-heading text-lg font-bold mb-4">Exercise Ideas:</h3>
+          <div class="space-y-4">
+            <div class="card p-6 bg-white">
+              <h4 class="font-semibold text-slate mb-2">Enrichment Pipeline Design</h4>
+              <p class="text-sm text-slate-light">Give them a list of target companies. Ask them to design a Clay workflow that finds decision-makers, enriches their data, and scores them for outreach.</p>
+            </div>
+            <div class="card p-6 bg-white">
+              <h4 class="font-semibold text-slate mb-2">Workflow Debugging</h4>
+              <p class="text-sm text-slate-light">Present a broken n8n workflow with sample data. Ask them to diagnose why it's failing and propose a fix.</p>
+            </div>
+            <div class="card p-6 bg-white">
+              <h4 class="font-semibold text-slate mb-2">Automation Audit</h4>
+              <p class="text-sm text-slate-light">Describe 3-4 manual workflows your team does. Ask them to prioritize which to automate and sketch the approach for each.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="card p-8 bg-white">
+            <h3 class="font-heading text-lg font-bold mb-4">What You're Really Evaluating</h3>
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 rounded-full bg-teal/20 flex items-center justify-center flex-shrink-0 text-sm font-bold text-teal">1</div>
+                <div>
+                  <p class="font-semibold text-slate">Operational thinking</p>
+                  <p class="text-sm text-slate-muted">Do they think about what breaks, what happens at scale, what needs monitoring?</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 rounded-full bg-teal/20 flex items-center justify-center flex-shrink-0 text-sm font-bold text-teal">2</div>
+                <div>
+                  <p class="font-semibold text-slate">Tool fluency</p>
+                  <p class="text-sm text-slate-muted">Can they describe how they'd build this in Clay/n8n/Make with real specificity?</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 rounded-full bg-teal/20 flex items-center justify-center flex-shrink-0 text-sm font-bold text-teal">3</div>
+                <div>
+                  <p class="font-semibold text-slate">Business judgment</p>
+                  <p class="text-sm text-slate-muted">Do they ask about the business context? Do they optimize for the right outcomes?</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 rounded-full bg-teal/20 flex items-center justify-center flex-shrink-0 text-sm font-bold text-teal">4</div>
+                <div>
+                  <p class="font-semibold text-slate">Production mindset</p>
+                  <p class="text-sm text-slate-muted">Do they design for reliability and maintenance, not just the happy path?</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 4 -->
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center reveal">
+        <div class="flex items-center gap-4 justify-center mb-6">
+          <div class="step-number bg-yellow text-slate">4</div>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate">Culture &amp; Values (30 min)</h2>
+        </div>
+        <p class="text-lg text-slate-light mb-8 max-w-2xl mx-auto">
+          Agent Ops people work across every team. Culture fit is about how they collaborate, communicate with non-technical stakeholders, and handle ambiguity in a fast-moving role.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="card p-6 reveal">
+          <h3 class="font-heading font-bold mb-3">Questions That Reveal Collaboration Style</h3>
+          <ul class="space-y-3 text-sm text-slate-light">
+            <li>"How do you decide which team's workflow to prioritize when sales, marketing, and ops all want automation help?"</li>
+            <li>"Tell me about a time you pushed back on automating something that wasn't ready to be automated."</li>
+            <li>"How do you explain to a sales leader why their 'simple automation request' is actually complex?"</li>
+          </ul>
+        </div>
+        <div class="card p-6 reveal">
+          <h3 class="font-heading font-bold mb-3">What Great Answers Sound Like</h3>
+          <ul class="space-y-3 text-sm text-slate-light">
+            <li>They use specific examples from real workflows, not hypotheticals</li>
+            <li>They show empathy for different teams' needs and priorities</li>
+            <li>They're honest about automation failures and what they learned</li>
+            <li>They get excited about making other people's work easier</li>
+            <li>They think about business impact, not just technical elegance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 relative overflow-hidden">
+    <div class="blob blob-teal blob-animate w-[400px] h-[400px] -bottom-40 -right-40 opacity-20"></div>
+
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal">
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate mb-4">
+        Want interview templates you can use right away?
+      </h2>
+      <p class="text-lg text-slate-light mb-8">
+        We'll share our complete interview scorecards and workflow evaluation rubrics.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <CTA text="Get the Templates" variant="primary" size="lg" />
+        <a href="/first-90-days" class="inline-flex items-center justify-center px-9 py-4 rounded-full bg-white text-slate font-semibold text-lg border border-border hover:border-teal hover:text-teal">
+          Next: First 90 Days →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('progress');
+      if (!bar) return;
+      const winHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrolled = (window.scrollY / winHeight) * 100;
+      bar.style.width = scrolled + '%';
+    });
+  </script>
+</BaseLayout>
